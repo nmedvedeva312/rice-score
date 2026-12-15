@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the calculator's only implementation in `docs/index.html` and copy it verbatim to `public/rice-calculator.html`; one source keeps GitHub Pages and the preview identical.
